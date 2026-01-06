@@ -7,7 +7,7 @@
 
 <!-- badges: end -->
 
-The goal of regexcite is to …
+The goal of regexcite is to practice the R workflow needed to create and publish R packages.
 
 ## Installation
 
